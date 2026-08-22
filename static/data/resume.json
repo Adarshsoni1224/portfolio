@@ -1,0 +1,254 @@
+{
+  "profile": {
+    "name": "Adarsh Soni",
+    "title": "Python Backend Developer | Full-Stack & AI Enthusiast",
+    "headline": "Engineering scalable backend systems, robust REST APIs, secure authentication flows, and resilient database architectures.",
+    "location": "India",
+    "email": "adarshsoni1224@gmail.com",
+    "phone": "+91 7771091422",
+    "github": "https://github.com/Adarshsoni1224",
+    "github_username": "Adarshsoni1224",
+    "linkedin": "https://linkedin.com/in/adarshsoni",
+    "avatar": "static/images/profile.jpg",
+    "avatar_fallback": "https://github.com/Adarshsoni1224.png",
+    "status": "Available for Backend & Full-Stack Opportunities",
+    "summary": "B.Tech Computer Science & IT student with hands-on experience in Python, Flask, SQL, Git/GitHub, and Linux. Built and debugged Flask applications involving multi-account authentication, SQLAlchemy models, Alembic migrations, session management, and PostgreSQL deployments on cloud platforms. Seeking Backend / Full-Stack opportunities with a deep interest in scalable architectures and AI.",
+    "education": {
+      "degree": "B.Tech in Computer Science & Information Technology",
+      "institution": "Shivajirao Kadam Institute of Technology & Management (SKITM)",
+      "period": "2026 – Present",
+      "location": "Indore, India"
+    }
+  },
+  "skills": {
+    "languages": [
+      {
+        "name": "Python",
+        "level": 92,
+        "badge": "Core Backend",
+        "icon": "fa-brands fa-python"
+      },
+      {
+        "name": "SQL",
+        "level": 88,
+        "badge": "Database Querying",
+        "icon": "fa-solid fa-database"
+      },
+      {
+        "name": "Bash / Shell",
+        "level": 80,
+        "badge": "Linux Scripting",
+        "icon": "fa-solid fa-terminal"
+      },
+      {
+        "name": "HTML5 / CSS3 / JS",
+        "level": 78,
+        "badge": "Frontend Basics",
+        "icon": "fa-brands fa-js"
+      }
+    ],
+    "backend": [
+      {
+        "name": "Flask",
+        "description": "Microframework application routing, blueprints, app factories, error handlers",
+        "icon": "fa-solid fa-flask"
+      },
+      {
+        "name": "Flask-SQLAlchemy",
+        "description": "ORM models, relationships, session transactions, eager/lazy loading",
+        "icon": "fa-solid fa-cubes"
+      },
+      {
+        "name": "RESTful APIs",
+        "description": "JSON contract design, status codes, query pagination, token auth",
+        "icon": "fa-solid fa-network-wired"
+      },
+      {
+        "name": "Jinja2",
+        "description": "Template inheritance, macro filters, dynamic server-side rendering",
+        "icon": "fa-solid fa-code"
+      },
+      {
+        "name": "Authentication & Sessions",
+        "description": "Password hashing (Werkzeug/Bcrypt), session cookies, device tokens",
+        "icon": "fa-solid fa-shield-halved"
+      },
+      {
+        "name": "WTForms & Validation",
+        "description": "Form CSRF protection, custom field validators, regex validation",
+        "icon": "fa-solid fa-check-double"
+      }
+    ],
+    "databases": [
+      {
+        "name": "PostgreSQL",
+        "description": "Production database schema design, indexing, foreign keys, ACID compliance",
+        "icon": "fa-solid fa-server"
+      },
+      {
+        "name": "MySQL",
+        "description": "Relational data modeling, table normalization, SQL joins",
+        "icon": "fa-solid fa-database"
+      },
+      {
+        "name": "SQLite",
+        "description": "Zero-config lightweight local development and testing database",
+        "icon": "fa-solid fa-file-code"
+      },
+      {
+        "name": "SQLAlchemy & Alembic",
+        "description": "Schema versioning, automated migrations (`flask db migrate/upgrade`)",
+        "icon": "fa-solid fa-arrows-spin"
+      }
+    ],
+    "tools": [
+      {
+        "name": "Git & GitHub",
+        "description": "Version control, branching, PR workflows, repository management",
+        "icon": "fa-brands fa-github"
+      },
+      {
+        "name": "Linux / Ubuntu",
+        "description": "Command line administration, process management, SSH, bash scripting",
+        "icon": "fa-brands fa-ubuntu"
+      },
+      {
+        "name": "Render",
+        "description": "Cloud PaaS web service deployment, environment secrets, build pipelines",
+        "icon": "fa-solid fa-cloud-arrow-up"
+      },
+      {
+        "name": "VS Code",
+        "description": "Primary IDE, linting, debugging, environment isolation (venv)",
+        "icon": "fa-solid fa-laptop-code"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "microblog",
+      "title": "Flask Microblog Web Application",
+      "category": "backend",
+      "featured": true,
+      "tagline": "Full-featured database-backed social microblogging platform with auth & relational models.",
+      "description": "Engineered a robust, database-backed web application built on Flask. Implemented user authentication, dynamic profile management, follow/unfollow mechanisms, and real-time feeds. Configured SQLAlchemy ORM with Alembic migrations for continuous database schema evolution and deployed on Render with PostgreSQL.",
+      "highlights": [
+        "Architected SQLAlchemy relational models with 1-to-Many and Many-to-Many self-referential relationships for follower networks.",
+        "Integrated Flask-Migrate (Alembic) to handle safe database schema updates across development and production.",
+        "Configured dual-database strategy: SQLite for local rapid iteration and PostgreSQL in production.",
+        "Debugged production routing, Jinja2 template hierarchies, virtualenv dependencies, and WSGI deployment."
+      ],
+      "stack": [
+        "Python",
+        "Flask",
+        "Flask-SQLAlchemy",
+        "PostgreSQL",
+        "SQLite",
+        "Alembic",
+        "Jinja2",
+        "Render"
+      ],
+      "github": "https://github.com/Adarshsoni1224",
+      "architecture": {
+        "pattern": "Application Factory + Blueprints Pattern",
+        "database_layer": "SQLAlchemy ORM with Alembic Migrations",
+        "security": "Werkzeug password hashing, CSRF Tokens, Secure Sessions",
+        "deployment": "Gunicorn WSGI + PostgreSQL on Render Cloud"
+      }
+    },
+    {
+      "id": "multi-account-auth",
+      "title": "Multi-Account & Saved Account Authentication Engine",
+      "category": "auth",
+      "featured": true,
+      "tagline": "Device-aware multi-user authentication system enabling fast account switching.",
+      "description": "Designed and built an advanced multi-account authentication architecture inspired by enterprise identity switchers (like Google & Instagram). Enables users to maintain multiple active logged-in accounts on a single browser/device and switch between profiles securely without re-entering credentials.",
+      "highlights": [
+        "Designed specialized `Device` and `SavedAccount` relational models for tracking device fingerprint tokens.",
+        "Implemented secure token generation, validation, and session lifecycle management for multi-user switching.",
+        "Created custom Alembic migration scripts to upgrade existing auth tables without data loss.",
+        "Built security boundaries to ensure session isolation across switched user contexts."
+      ],
+      "stack": [
+        "Python",
+        "Flask",
+        "SQLAlchemy",
+        "SQLite / PostgreSQL",
+        "Session Management",
+        "Token Auth"
+      ],
+      "github": "https://github.com/Adarshsoni1224",
+      "architecture": {
+        "pattern": "Token-Based Device Fingerprinting & Multi-Session Switcher",
+        "database_layer": "Device -> SavedAccount Foreign Key Association Models",
+        "security": "Cryptographic Device Tokens, Context Isolation, Expiring Sessions"
+      }
+    },
+    {
+      "id": "password-validator",
+      "title": "Enterprise Strong Password Validation & Security Suite",
+      "category": "security",
+      "featured": true,
+      "tagline": "Custom regex-powered validation engine and real-time password strength analyzer.",
+      "description": "Constructed a comprehensive password security validation module using WTForms and custom Python validation rules. Enforces rigorous entropy criteria (minimum 8 characters, uppercase, lowercase, numeric digits, and special characters) with dynamic real-time visual UI feedback.",
+      "highlights": [
+        "Built custom WTForms validator classes that enforce strict entropy rules before database submission.",
+        "Integrated real-time client-side feedback indicators synchronized with backend server-side validation.",
+        "Applied defensively in user registration, password change, and credential recovery workflows.",
+        "Designed clean reusable validator decorators for standard Flask form classes."
+      ],
+      "stack": [
+        "Python",
+        "Flask",
+        "WTForms",
+        "Regex",
+        "UI Validation",
+        "Security Best Practices"
+      ],
+      "github": "https://github.com/Adarshsoni1224",
+      "architecture": {
+        "pattern": "Pluggable Form Validation Decorator & RegEx Matrix",
+        "security": "Defense-in-depth client and server-side password entropy verification"
+      }
+    },
+    {
+      "id": "marks-management",
+      "title": "Internal Academic Marks Management System",
+      "category": "system",
+      "featured": false,
+      "tagline": "Automated academic record database system for student performance calculation.",
+      "description": "Developed a Python and SQL-based backend utility to manage institutional student marks, calculate GPAs/percentages, generate academic progress summaries, and handle transactional database modifications with integrity checks.",
+      "highlights": [
+        "Structured normalized database schemas for student records, courses, semesters, and assessment scores.",
+        "Engineered automated calculation scripts for grade point averages and subject performance metrics.",
+        "Implemented transactional integrity checks to prevent duplicate or conflicting score entries."
+      ],
+      "stack": ["Python", "SQLite", "SQL", "Database Design", "Reporting"],
+      "github": "https://github.com/Adarshsoni1224",
+      "architecture": {
+        "pattern": "Transactional Relational Data Pipeline",
+        "database_layer": "Normalized SQLite Relational Tables with Foreign Key Constraints"
+      }
+    }
+  ],
+  "experience": [
+    {
+      "period": "2024 – Present (~1 Year)",
+      "role": "Practical Python Backend Developer",
+      "type": "Learning, Project Engineering & Architecture",
+      "description": "Dedicated over a year to hands-on backend engineering, mastering Python fundamentals, building structured web applications with Flask, designing relational databases with PostgreSQL/SQLite, writing schema migrations with Alembic, and deploying production services on cloud infrastructure."
+    },
+    {
+      "period": "2026 – Present",
+      "role": "B.Tech in Computer Science & Information Technology",
+      "type": "Shivajirao Kadam Institute of Technology & Management (SKITM)",
+      "description": "Pursuing undergraduate degree in CS & IT, focusing on Data Structures, Algorithms, Database Management Systems (DBMS), Operating Systems, Software Engineering, and Artificial Intelligence."
+    }
+  ],
+  "metrics": {
+    "projects_built": "5+",
+    "backend_experience_months": "12+",
+    "sql_migrations_managed": "20+",
+    "commits_pushed": "150+"
+  }
+}

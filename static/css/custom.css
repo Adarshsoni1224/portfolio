@@ -1,0 +1,331 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
+
+/* ==========================================================================
+   DYNAMIC THEME ENGINE
+   ========================================================================== */
+
+/* Default Theme: Electric Cyberpunk (Neon Violet, Cyan & Emerald) */
+:root {
+  --theme-primary: #a855f7;
+  --theme-primary-rgb: 168, 85, 247;
+  --theme-secondary: #06b6d4;
+  --theme-secondary-rgb: 6, 182, 212;
+  --theme-accent: #ec4899;
+  --theme-accent-rgb: 236, 72, 153;
+  --theme-bg: #060812;
+  --theme-card: rgba(14, 18, 36, 0.75);
+  --theme-border: rgba(168, 85, 247, 0.18);
+  --theme-border-glow: rgba(168, 85, 247, 0.45);
+  --theme-text-glow: rgba(168, 85, 247, 0.5);
+  --theme-btn-gradient: linear-gradient(135deg, #a855f7, #06b6d4);
+}
+
+/* Theme 1: Cyber Emerald (Python Green & Cyan) */
+[data-theme="emerald"] {
+  --theme-primary: #10b981;
+  --theme-primary-rgb: 16, 185, 129;
+  --theme-secondary: #06b6d4;
+  --theme-secondary-rgb: 6, 182, 212;
+  --theme-accent: #8b5cf6;
+  --theme-accent-rgb: 139, 92, 246;
+  --theme-bg: #060a0f;
+  --theme-card: rgba(11, 22, 34, 0.75);
+  --theme-border: rgba(16, 185, 129, 0.2);
+  --theme-border-glow: rgba(16, 185, 129, 0.45);
+  --theme-text-glow: rgba(16, 185, 129, 0.5);
+  --theme-btn-gradient: linear-gradient(135deg, #10b981, #06b6d4);
+}
+
+/* Theme 2: Neon Violet / Cyberpunk */
+[data-theme="violet"] {
+  --theme-primary: #a855f7;
+  --theme-primary-rgb: 168, 85, 247;
+  --theme-secondary: #06b6d4;
+  --theme-secondary-rgb: 6, 182, 212;
+  --theme-accent: #ec4899;
+  --theme-accent-rgb: 236, 72, 153;
+  --theme-bg: #060812;
+  --theme-card: rgba(14, 18, 36, 0.75);
+  --theme-border: rgba(168, 85, 247, 0.2);
+  --theme-border-glow: rgba(168, 85, 247, 0.45);
+  --theme-text-glow: rgba(168, 85, 247, 0.5);
+  --theme-btn-gradient: linear-gradient(135deg, #a855f7, #ec4899);
+}
+
+/* Theme 3: Sapphire Blue / Enterprise Tech */
+[data-theme="sapphire"] {
+  --theme-primary: #3b82f6;
+  --theme-primary-rgb: 59, 130, 246;
+  --theme-secondary: #38bdf8;
+  --theme-secondary-rgb: 56, 189, 248;
+  --theme-accent: #6366f1;
+  --theme-accent-rgb: 99, 102, 241;
+  --theme-bg: #050b18;
+  --theme-card: rgba(10, 20, 42, 0.75);
+  --theme-border: rgba(59, 130, 246, 0.2);
+  --theme-border-glow: rgba(59, 130, 246, 0.45);
+  --theme-text-glow: rgba(59, 130, 246, 0.5);
+  --theme-btn-gradient: linear-gradient(135deg, #3b82f6, #38bdf8);
+}
+
+/* Theme 4: Solar Amber / Gold Flame */
+[data-theme="amber"] {
+  --theme-primary: #f59e0b;
+  --theme-primary-rgb: 245, 158, 11;
+  --theme-secondary: #f97316;
+  --theme-secondary-rgb: 249, 115, 22;
+  --theme-accent: #ef4444;
+  --theme-accent-rgb: 239, 68, 68;
+  --theme-bg: #0d0905;
+  --theme-card: rgba(28, 18, 10, 0.75);
+  --theme-border: rgba(245, 158, 11, 0.2);
+  --theme-border-glow: rgba(245, 158, 11, 0.45);
+  --theme-text-glow: rgba(245, 158, 11, 0.5);
+  --theme-btn-gradient: linear-gradient(135deg, #f59e0b, #f97316);
+}
+
+/* Theme 5: Crimson Ruby */
+[data-theme="ruby"] {
+  --theme-primary: #f43f5e;
+  --theme-primary-rgb: 244, 63, 94;
+  --theme-secondary: #fb7185;
+  --theme-secondary-rgb: 251, 113, 133;
+  --theme-accent: #c084fc;
+  --theme-accent-rgb: 192, 132, 252;
+  --theme-bg: #0f0609;
+  --theme-card: rgba(30, 12, 20, 0.75);
+  --theme-border: rgba(244, 63, 94, 0.2);
+  --theme-border-glow: rgba(244, 63, 94, 0.45);
+  --theme-text-glow: rgba(244, 63, 94, 0.5);
+  --theme-btn-gradient: linear-gradient(135deg, #f43f5e, #c084fc);
+}
+
+/* Theme 6: Titanium Obsidian */
+[data-theme="obsidian"] {
+  --theme-primary: #f1f5f9;
+  --theme-primary-rgb: 241, 245, 249;
+  --theme-secondary: #94a3b8;
+  --theme-secondary-rgb: 148, 163, 184;
+  --theme-accent: #38bdf8;
+  --theme-accent-rgb: 56, 189, 248;
+  --theme-bg: #090b10;
+  --theme-card: rgba(18, 22, 32, 0.75);
+  --theme-border: rgba(241, 245, 249, 0.15);
+  --theme-border-glow: rgba(241, 245, 249, 0.35);
+  --theme-text-glow: rgba(241, 245, 249, 0.4);
+  --theme-btn-gradient: linear-gradient(135deg, #f1f5f9, #94a3b8);
+}
+
+/* ==========================================================================
+   GLOBAL BASE STYLES
+   ========================================================================== */
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--theme-bg);
+  color: #e2e8f0;
+  overflow-x: hidden;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+::selection {
+  background: rgba(var(--theme-primary-rgb), 0.35);
+  color: var(--theme-primary);
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Dynamic Text & Badges */
+.theme-gradient-text {
+  background: linear-gradient(135deg, var(--theme-primary), var(--theme-secondary), var(--theme-accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.theme-primary-text {
+  color: var(--theme-primary);
+}
+
+.theme-secondary-text {
+  color: var(--theme-secondary);
+}
+
+.theme-accent-text {
+  color: var(--theme-accent);
+}
+
+.theme-btn-primary {
+  background: var(--theme-btn-gradient);
+  color: #ffffff;
+  font-weight: 700;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 8px 25px -6px var(--theme-border-glow);
+}
+
+.theme-btn-primary:hover {
+  filter: brightness(1.15);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px -4px var(--theme-border-glow);
+}
+
+.theme-pill-primary {
+  background: rgba(var(--theme-primary-rgb), 0.12);
+  color: var(--theme-primary);
+  border: 1px solid rgba(var(--theme-primary-rgb), 0.3);
+}
+
+.theme-pill-secondary {
+  background: rgba(var(--theme-secondary-rgb), 0.12);
+  color: var(--theme-secondary);
+  border: 1px solid rgba(var(--theme-secondary-rgb), 0.3);
+}
+
+/* Glassmorphic Elements */
+.glass-panel {
+  background: rgba(10, 14, 26, 0.8);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--theme-border);
+  transition: border-color 0.4s ease;
+}
+
+.glass-card {
+  background: var(--theme-card);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--theme-border);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card:hover {
+  border-color: var(--theme-border-glow);
+  box-shadow: 0 14px 40px -10px var(--theme-border-glow);
+  transform: translateY(-3px);
+}
+
+/* Big Profile Glow Ring */
+.profile-glow-ring {
+  background: linear-gradient(135deg, var(--theme-primary), var(--theme-secondary), var(--theme-accent));
+  padding: 5px;
+  border-radius: 2rem;
+  box-shadow: 0 0 50px -5px var(--theme-border-glow);
+  transition: all 0.4s ease;
+}
+
+/* Terminal Window */
+.terminal-window {
+  background: rgba(6, 10, 20, 0.95);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--theme-border-glow);
+  box-shadow: 0 20px 50px -15px rgba(0, 0, 0, 0.9), 0 0 30px -5px var(--theme-border-glow);
+  transition: border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.terminal-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.terminal-scroll::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.3);
+}
+.terminal-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+}
+.terminal-scroll::-webkit-scrollbar-thumb:hover {
+  background: var(--theme-primary);
+}
+
+/* Blinking Terminal Cursor */
+.terminal-cursor {
+  display: inline-block;
+  width: 8px;
+  height: 15px;
+  background-color: var(--theme-primary);
+  vertical-align: middle;
+  animation: blink 1s step-start infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+/* Ambient Glow Blobs */
+.gradient-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(95px);
+  pointer-events: none;
+  opacity: 0.28;
+  z-index: 0;
+  transition: background-color 0.6s ease, transform 0.6s ease;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--theme-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--theme-primary);
+}
+
+/* Floating Animations */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes floatReverse {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 4s ease-in-out infinite;
+}
+
+.animate-float-reverse {
+  animation: floatReverse 4.5s ease-in-out infinite;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Theme Switcher Pill */
+.theme-picker-pill {
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.theme-picker-pill:hover {
+  transform: scale(1.25);
+}
+.theme-picker-pill.active {
+  box-shadow: 0 0 0 2px #ffffff, 0 0 10px rgba(255, 255, 255, 0.8);
+}
